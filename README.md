@@ -16,7 +16,7 @@ Not reproduced (need a GPU and hours of compute): Fig. 8 (MNIST DP-SGD), Tables 
 
 ```bash
 pip install -r requirements.txt     # numpy, scipy, pandas, matplotlib
-./run_all.sh                        # ~10 min on 2 cores; writes results-new/
+bash run_all.sh                       # ~10 min on 2 cores; writes results-new/
 ```
 
 `run_all.sh` runs both experiments with the authors' settings (1,000,000 records, delta = 1e-10, 1000 repeats,
